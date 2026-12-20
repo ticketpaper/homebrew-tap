@@ -9,4 +9,4 @@ brew install --cask ticketpaper/tap/<name>
 
 | App | Description | Install |
 |-----|-------------|---------|
-| [PokeDesk](https://github.com/ticketpaper/PokeDesk) | Pokémon desktop pet + DS-style Pokédex for macOS<br>맥 바탕화면 포켓몬 데스크톱펫 + DS풍 도감 | `brew install --cask ticketpaper/tap/pokedesk` |
+| [PokéDesk](https://github.com/ticketpaper/PokeDesk) | Pokémon desktop pet + DS-style Pokédex for macOS<br>맥 바탕화면 포켓몬 데스크톱펫 + DS풍 도감 | `brew install --cask ticketpaper/tap/pokedesk` |
