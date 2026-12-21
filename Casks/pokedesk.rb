@@ -1,6 +1,6 @@
 cask "pokedesk" do
-  version "1.2"
-  sha256 "5bc99a7d27ac8c4456c6420125dd6453698abff3046c7e952f04eaa543792931"
+  version "1.2.1"
+  sha256 "49fd06b76d628ce145d0af6bfa9207fdc77dabcda9045162463f219aaa88f4a9"
 
   url "https://github.com/ticketpaper/PokeDesk/releases/download/v#{version}/PokeDesk-#{version}.dmg"
   name "PokéDesk"
